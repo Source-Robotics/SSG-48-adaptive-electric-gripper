@@ -18,7 +18,7 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 | M2 | 10 mm | 1 |  |  |
 | M3 | 8 mm | 7 | Cheese head screw |  |
 | M4 | 10 mm | 4 |  |  |
-| M3 | 12 mm | 4 |  |  |
+| M3 | 12 mm | 5 | 1 more for a PAROL6: the homing screw in the coupler connector |  |
 | M3 | 10 mm | 4 |  |  |
 
 
@@ -52,6 +52,7 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 | MGN7C slider | 2 | [Reference image](../Photos/MGN7C_carriage.jpg) | [Link](https://s.click.aliexpress.com/e/_oEZfs3x)<br>[amazon.de](https://www.amazon.de/s?k=MGN7C+slider&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B08ZS6DFCN?tag=sourcerobotic-20) |
 | Linear guide | 1 | 100 mm<br>[Reference image](../Photos/MGN7_rail.jpg) | [Link](https://s.click.aliexpress.com/e/_oBSDfjN)<br>[amazon.de](https://www.amazon.de/s?k=MGN7+linear+rail&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/s?k=mgn7c+linear+rail&tag=sourcerobotic-20) |
 | Magnet | 1 | 6 mm diameter, 2.5 mm thickness, diametrically magnetised<br>[Reference image](../Photos/magnet_diametrically.png) | [Link](https://source-robotics.com/products/6x2-5mm-diametrical-neodymium-magnet) |
+| Magnet | 1 | 8 mm diameter, 3 mm thickness (the Amazon ones are 2.5 mm thick). Only for the PAR6: the J6 homing magnet in the coupler connector | [Link](https://s.click.aliexpress.com/e/_c4tF3Rzf)<br>[amazon.de](https://www.amazon.de/dp/B00DCF7MYC?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0DHQ7QVBB?tag=sourcerobotic-20) |
 
 ---
 
