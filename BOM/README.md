@@ -21,6 +21,16 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 | M3 | 12 mm | 5 | 1 more for a PAROL6: the homing screw in the coupler connector |  |
 | M3 | 10 mm | 4 |  |  |
 
+### Screws for the fingers
+
+Not counted above: they depend on the [fingers](../Print%20files/Jaws) you print. The screws at the jaw must go 5 to 7 mm into it: the hole is 8 mm deep, and a longer screw pushes the brass insert out.
+
+| Fingers | Diameter / Type | Length | Quantity | Description | Link |
+|---------|-----------------|--------|----------|-------------|------|
+| Finger_1 | M3 | 12 mm | 8 | Hold the two fingers on the jaws |  |
+| fin_ray_1 or fin_ray_3 | M3, low head | 8 mm | 8 | Hold the two jaw plates (Jaw_plate_fin_ray) on the jaws. The pocket for the head is 2.25 mm deep: a normal head stands out of it |  |
+| fin_ray_1 or fin_ray_3 | M3 | 10 mm | 12 | Hold the two fingers in the jaw plates, three from each side |  |
+
 
 ---
 
