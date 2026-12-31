@@ -66,7 +66,7 @@
 | I want to | Go to |
 |---|---|
 | **Buy an assembled gripper** | [source-robotics.com](https://source-robotics.com/products/compliant-gripper) |
-| **Build my own** | [BOM](BOM/) · [print files](Print%20files/) · [assembly manual](Assembly%20manual/) · [assembly video](https://www.youtube.com/watch?v=127zXHKuqIg) · [cables](Assembly%20manual/Building_cables.md) · [build guide](https://docs.source-robotics.com/SSG48-gripper-docs/latest/build/) |
+| **Build my own** | [BOM](BOM/) · [print files](Print%20files/) · [assembly manual](Assembly%20manual/) · [3D assembly manual](https://docs.source-robotics.com/assembly/ssg-48/) · [assembly video](https://www.youtube.com/watch?v=127zXHKuqIg) · [cables](Assembly%20manual/Building_cables.md) · [build guide](https://docs.source-robotics.com/SSG48-gripper-docs/latest/build/) |
 | **Set it up and make it move** | [Quick start](https://docs.source-robotics.com/SSG48-gripper-docs/latest/quick-start/) · [Motor GUI](https://motorgui.com/), in the browser ([guide](https://docs.source-robotics.com/SSG48-gripper-docs/latest/05-setup/motor-gui/)) |
 | **Program it** | [Python API](https://github.com/Source-Robotics/Spectral-BLDC-Python) ([first program](https://docs.source-robotics.com/SSG48-gripper-docs/latest/06-operation/python/#the-first-program)) · [ROS 2 package](https://github.com/Lass6230/ssg48_adaptive_electric_gripper_ros2) · [MSG gripper's ROS 2 package](https://github.com/BiomechatronicsLab/source_robotics_msg_gripper_ros2), which drives the SSG-48 too · [CAN and UART commands](https://docs.source-robotics.com/SSG48-gripper-docs/latest/reference/) |
 | **Simulate it** | [URDF and MuJoCo models](ssg48_description/) |
